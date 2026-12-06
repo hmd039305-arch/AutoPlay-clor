@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">لاعب تلقائي</string>
+    <string name="service_desc">يقرأ الشاشة ويضغط عليها ليلعب بدلاً عن المستخدم الذي لا يستطيع اللمس.</string>
+</resources>
